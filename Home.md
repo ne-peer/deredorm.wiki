@@ -1,4 +1,6 @@
-Welcome to the deredorm wiki! (memo)
+# Deredorm Documents
 
-build option `--output-hashing=all` : clear cache  
-https://github.com/angular/angular-cli/wiki/build
+## Build
+`ng build --output-hashing=all`
+
+Note: `--output-hashing` is cache-busting request to browser. ([Angular-cli Doc](https://github.com/angular/angular-cli/wiki/build))
