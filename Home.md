@@ -1,5 +1,3 @@
-# Deredorm Documents
-
 ## Build
 `ng build --output-hashing=all`
 
